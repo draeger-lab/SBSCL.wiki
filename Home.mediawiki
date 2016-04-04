@@ -1,0 +1,15 @@
+=The Systems Biology Simulation Core Library=
+
+==Introduction==
+
+The Systems Biology Simulation Core Library provides an efficient and exhaustive Java™ implementation of methods to interpret the content of models encoded in the Systems Biology Markup Language ([http://sbml.org SBML]) and its numerical solution. This library is based on the [http://sbml.org/Software/JSBML JSBML] project and can be used on every operating system, for which a Java Virtual Machine is available.
+
+Please note that this project does not contain any user interface, neither a command-line interface, nor a graphical user interface. This project has been developed as a pure programming library. To support the Minimum Information About a Simulation Experiment ([http://biomodels.net/miase/ MIASE]) effort, it understands Simulation Experiment Description Markup Language ([http://sed-ml.org SED-ML]) files.
+
+Its abstract type and interface hierarchy facilitates the implementation of further community standards, such as [http://www.cellml.org CellML].
+
+{|style="border-style: solid; border-width: 20px; border-color:#A51E37; padding: 10px;"
+|
+When using the Simulation Core Library, please cite:
+Roland Keller, Alexander Dörr, Akito Tabira, Akira Funahashi, Michael J. Ziller, Richard Adams, Nicolas Rodriguez, Nicolas Le Novère, Noriko Hiroi, Hannes Planatscher, Andreas Zell, and Andreas Dräger. The systems biology simulation core algorithm. *BMC Systems Biology*, 7:55, July 2013. &#91; [http://dx.doi.org/10.1186/1752-0509-7-55 DOI] &#124; [http://www.biomedcentral.com/1752-0509/7/55 link] &#124; [http://www.biomedcentral.com/content/pdf/1752-0509-7-55.pdf pdf] 	&#93;
+|}
